@@ -1,0 +1,11 @@
+staticSites:
+  - name: cmt-online-record
+    rootDir: .
+    buildCommand: npm install && npm run build
+    publishPath: dist
+    pullRequestPreviewsEnabled: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: GEMINI_API_KEY
+        sync: false

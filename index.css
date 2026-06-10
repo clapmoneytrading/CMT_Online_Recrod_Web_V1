@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2d3748;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a5568;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #718096;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #6366f1;
+  cursor: pointer;
+  border-radius: 50%;
+  margin-top: -6px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #6366f1;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.metallic-gold-title {
+  letter-spacing: 0;
+  font-family: "Arial Black", Impact, system-ui, sans-serif;
+  background:
+    linear-gradient(180deg, #fff7c2 0%, #facc15 24%, #b7791f 46%, #fff2a8 58%, #8a5a0a 78%, #f6d365 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 236, 153, 0.72);
+  text-shadow:
+    0 0 5px rgba(255, 244, 179, 0.92),
+    0 0 14px rgba(250, 204, 21, 0.8),
+    0 0 32px rgba(202, 138, 4, 0.68),
+    0 3px 0 rgba(83, 52, 6, 0.9),
+    0 8px 18px rgba(0, 0, 0, 0.75);
+}

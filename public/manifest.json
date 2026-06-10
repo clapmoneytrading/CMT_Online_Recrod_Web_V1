@@ -1,0 +1,17 @@
+{
+  "name": "Recorder Pro",
+  "short_name": "Recorder",
+  "description": "Professional browser-based screen and webcam recorder",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3241/3241724.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

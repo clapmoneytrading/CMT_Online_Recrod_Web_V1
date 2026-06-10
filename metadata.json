@@ -1,0 +1,10 @@
+{
+  "name": "CMT Recording Online",
+  "description": "A browser-based application to record your webcam, screen, and audio with real-time virtual background replacement and other professional features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": []
+}
